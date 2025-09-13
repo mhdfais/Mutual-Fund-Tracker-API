@@ -2,7 +2,13 @@ import dotenv from "dotenv";
 import { connectDB } from "./config/dbConnect";
 import app from "./app";
 
+
 dotenv.config();
+
+
+
+
+
 
 const port = process.env.PORT || 4444;
 connectDB()
